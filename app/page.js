@@ -59,12 +59,15 @@ export default function HomePage() {
         <div className="badge">TabNews</div>
         <h1>Em construção</h1>
         <p className="lead">
-          Estamos neste exato momento reconstruindo o TabNews, um lugar na internet para quem
-          trabalha com tecnologia e precisa consumir conteúdos com valor concreto.
+          Estamos neste exato momento reconstruindo o TabNews, um lugar na
+          internet para quem trabalha com tecnologia e precisa consumir
+          conteúdos com valor concreto.
         </p>
 
         <div className="stats-card">
-          <span className="stats-label">Total de conteúdos publicados no TabNews</span>
+          <span className="stats-label">
+            Total de conteúdos publicados no TabNews
+          </span>
           <Suspense fallback={statsFallback}>
             <PublishedContentsCount />
           </Suspense>
